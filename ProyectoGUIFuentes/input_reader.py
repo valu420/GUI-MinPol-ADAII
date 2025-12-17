@@ -1,4 +1,5 @@
 from normalizador import a_int
+from normalizador import float_a_entero_decimal
 
 
 def leer_archivo_entrada(ruta):
@@ -16,7 +17,7 @@ def leer_archivo_entrada(ruta):
     p = [a_int(x) for x in lineas[idx].split(",")]
     idx += 1
 
-    v = [a_int(x) for x in lineas[idx].split(",")]
+    v = v = [float_a_entero_decimal(x, decimales=3) for x in lineas[idx].split(",")]
     idx += 1
 
     s = []
